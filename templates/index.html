@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flood Prediction System</title>
+
+    <style>
+        body{
+            font-family: Arial;
+            background-color: #dff6ff;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        .container{
+            background: white;
+            width: 400px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 10px;
+        }
+
+        input{
+            width: 90%;
+            padding: 10px;
+            margin: 10px;
+        }
+
+        button{
+            background-color: blue;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+        }
+
+        h1{
+            color: darkblue;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Flood Prediction System</h1>
+
+<form action="/predict" method="post">
+
+<input type="text" name="rainfall" placeholder="Enter Rainfall" required>
+
+<input type="text" name="temperature" placeholder="Enter Temperature" required>
+
+<input type="text" name="population" placeholder="Enter Population Density" required>
+
+<input type="text" name="historical" placeholder="Historical Floods" required>
+
+<br><br>
+
+<button type="submit">Predict</button>
+
+</form>
+
+<h2>{{ prediction_text }}</h2>
+
+</div>
+
+</body>
+</html>
